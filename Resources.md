@@ -6,7 +6,7 @@
 
 
 ### Components
-![](https://cdn.discordapp.com/attachments/907924176004841473/1195035439992688750/image.png?ex=65b2867b&is=65a0117b&hm=85257eeed28f888ee6f07cd7ce7c1371c73c8af30b0dea1ce2943968b9a90299&)
+![](https://cdn.discordapp.com/attachments/907924176004841473/1195036095885348964/image.png?ex=65b28717&is=65a01217&hm=b63f1e05d3d13c6f262e63ed119c5c2a87c114037c9c53a56074dbb0461562ff&)
 
 ## Contributors
 + **Daniela Kremenska** - 3D modelling, assembling the body.
